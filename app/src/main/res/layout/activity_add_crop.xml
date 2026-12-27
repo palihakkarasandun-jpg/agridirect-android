@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1310"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add New Harvest"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Publish fresh crops directly to nearby buyers"
+            android:textColor="#00E676"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/etCropName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#00E676"
+            android:hint="Crop Name (e.g., Organic Tomatoes)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#9EAEA5" />
+
+        <EditText
+            android:id="@+id/etCategory"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#00E676"
+            android:hint="Category (Vegetables, Fruits, Grains, Spices)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#9EAEA5" />
+
+        <EditText
+            android:id="@+id/etPricePerKg"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#00E676"
+            android:hint="Price per kg (LKR)"
+            android:inputType="numberDecimal"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#9EAEA5" />
+
+        <EditText
+            android:id="@+id/etAvailableKg"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#00E676"
+            android:hint="Available Stock (kg)"
+            android:inputType="numberDecimal"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#9EAEA5" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etCity"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:backgroundTint="#00E676"
+                android:hint="Farm City (e.g., Akuressa)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#9EAEA5" />
+
+            <Button
+                android:id="@+id/btnDetectCity"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#1F3D2E"
+                android:text="GPS City"
+                android:textColor="#00E676" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSaveCrop"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="#00E676"
+            android:text="PUBLISH HARVEST"
+            android:textColor="#0B1310"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
